@@ -270,6 +270,11 @@
   <div id="news" class="secondary-content mt-4 mb-5">
     <div class="container">
 
+      <a class="newsItem" href="https://www.justice.gov/opa/pr/justice-department-sues-lyft-denying-rides-passengers-service-dogs-wheelchairs" target="_blank">
+        <span>November 2026</span>Justice Department Sues Lyft
+        <p>discriminating against passengers with disabilities, including those who use service animals and mobility devices such as stowable wheelchairs. The lawsuit, filed in the U.S. District Court for the Northern District of California, alleges Lyft violated Title III of the Americans with Disabilities Act of 1990 (ADA), which prohibits private transportation companies, such as Lyft, from discriminating based on disability... (read more)</p>
+      </a>
+
       <a class="newsItem" href="https://www.pittwire.pitt.edu/features-articles/2026/04/28/volunteer-service-dog-canine-companion" target="_blank">
         <span>April 2026</span>A service dog opened doors for this senior
         <p>For Emma Levick, a dog made all the difference; in this case, a service dog named Zia. In 2022, just a week before starting classes her first year at Pitt, Levick was paired with a golden retriever-Labrador mix from Canine Companions... (read more)</p>
