@@ -56,12 +56,19 @@
           </a>
         </div>
 
+
         <!-- Venmo Donation -->
         <div class="col-md-6 mb-4">
           <h3>Donate with Venmo</h3>
           <p>Scan the QR code below to donate.</p>
 
           <img src="/public/img/venmo.png" alt="Ibi Semper Training Venmo donation QR code" class="img-fluid" style="max-width: 250px;">
+
+          <div class="mt-3">
+            <a href="https://account.venmo.com/u/IbiSemper" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+              Donate with Venmo
+            </a>
+          </div>
         </div>
 
       </div>
