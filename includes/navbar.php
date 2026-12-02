@@ -35,7 +35,8 @@
               <a class="dropdown-item" href="/volunteer.php">Volunteer</a>
               <a class="dropdown-item" href="/purchase.php">Purchase</a>
               <a class="dropdown-item" href="https://www.bonfire.com/store/ibi-semper-training" target="_blank">Bonfire Merchandise</a>
-              <a class="dropdown-item" href="https://www.paypal.com/donate/?hosted_button_id=F3Y33KXX3RCWL" target="_blank">Make a Donation</a>
+              <a class="dropdown-item" href="/donate.php" target="_blank">Make a Donation</a>
+              <!-- <a class="dropdown-item" href="https://www.paypal.com/donate/?hosted_button_id=F3Y33KXX3RCWL" target="_blank">Make a Donation</a> -->
               <!-- <a class="dropdown-item" href="/sponsor.php">Sponsor Opportunities</a> -->
             </div>
           </li>
